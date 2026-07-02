@@ -1,0 +1,117 @@
+body{
+
+    background:linear-gradient(
+        -45deg,
+        #1a2b4c,
+        #101621,
+        #39264d,
+        #081833
+    );
+
+    background-size:400% 400%;
+
+    animation:bgMove 15s ease infinite;
+
+    min-height:100vh;
+
+    font-family:Segoe UI,sans-serif;
+
+}
+
+@keyframes bgMove{
+
+    0%{background-position:0% 50%;}
+
+    50%{background-position:100% 50%;}
+
+    100%{background-position:0% 50%;}
+
+}
+
+.glass{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+
+}
+
+h1{
+
+    color:white;
+
+}
+
+.form-control{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:12px;
+
+}
+
+.form-control:focus{
+
+    box-shadow:0 0 10px rgba(255,255,255,.5);
+
+}
+
+.btn{
+
+    border-radius:10px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    height:220px;
+
+    object-fit:cover;
+
+}
+
+.card-body{
+
+    text-align:center;
+
+}
+
+.card-title{
+
+    font-weight:bold;
+
+}
+
+.card-text{
+
+    margin-bottom:8px;
+
+}
